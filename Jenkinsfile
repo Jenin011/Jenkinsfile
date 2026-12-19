@@ -37,7 +37,7 @@ pipeline {
         }
         failure {
             echo "Pipeline failed! Sending email alert..."
-            mail to: 'kjenin48@gmail.com',
+            mail to: 'ksjenin65@gmail.com.com',
                  subject: "FAILED: Jenkins Build #${env.BUILD_NUMBER} (${env.JOB_NAME})",
                  body: """The Jenkins CI pipeline failed.
 
